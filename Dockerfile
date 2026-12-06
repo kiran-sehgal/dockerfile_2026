@@ -1,8 +1,8 @@
 from nginx
 run apt-get update -y
-run apt-get install wget unzip -y
-run wget https://freewebsitetemplates.com/download/applefarm/
+run apt-get install git -y
+run git clone https://github.com/hackwithabhi/painterpro.git
 run rm -rvf /usr/share/nginx/html/*
-run unzip index.html
-run cp -rvf applefarm/* /usr/share/nginx/html/
-run rm -rvf index.html applefarm
+run cp -rvf painterpro/* /usr/share/nginx/html/
+run rm -rvf painterpro
+
